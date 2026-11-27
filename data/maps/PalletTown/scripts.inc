@@ -21,6 +21,8 @@ PalletTown_EventScript_TryReadySignLady::
 
 PalletTown_EventScript_SetSignLadyDone::
 	setvar VAR_MAP_SCENE_PALLET_TOWN_SIGN_LADY, 2
+	setobjectxyperm LOCALID_PALLET_SIGN_LADY, 0, 14
+	setobjectmovementtype LOCALID_PALLET_SIGN_LADY, MOVEMENT_TYPE_FACE_RIGHT
 	return
 
 PalletTown_EventScript_SetSignLadyPos::
@@ -30,7 +32,7 @@ PalletTown_EventScript_SetSignLadyPos::
 	return
 
 PalletTown_EventScript_MoveSignLadyToRouteEntrance::
-	setobjectxyperm LOCALID_PALLET_SIGN_LADY, 12, 2
+	setobjectxyperm LOCALID_PALLET_SIGN_LADY, 3, 10
 	setobjectmovementtype LOCALID_PALLET_SIGN_LADY, MOVEMENT_TYPE_FACE_DOWN
 	setvar SIGN_LADY_READY, TRUE
 	return
@@ -203,12 +205,12 @@ PalletTown_EventScript_OakTrigger::
 	delay 30
 	call_if_eq VAR_TEMP_1, 0, PalletTown_EventScript_OakLeadPlayerToLabLeft
 	call_if_eq VAR_TEMP_1, 1, PalletTown_EventScript_OakLeadPlayerToLabRight
-	opendoor 16, 13
+	opendoor 18, 13
 	waitdooranim
 	applymovement LOCALID_PALLET_PROF_OAK, PalletTown_Movement_OakEnterLab
 	applymovement LOCALID_PLAYER, PalletTown_Movement_PlayerEnterLab
 	waitmovement 0
-	closedoor 16, 13
+	closedoor 18, 13
 	waitdooranim
 	setvar VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 1
 	clearflag FLAG_HIDE_OAK_IN_HIS_LAB
@@ -243,30 +245,29 @@ PalletTown_EventScript_OakLeadPlayerToLabRight::
 	return
 
 PalletTown_Movement_OakEnterLeft::
-	walk_up
-	walk_up
+	walk_right
 	walk_right
 	walk_up
 	walk_up
-	walk_right
+	walk_up
+	walk_up
 	walk_up
 	walk_up
 	step_end
 
 PalletTown_Movement_OakEnterRight::
 	walk_right
-	walk_up
-	walk_up
+	walk_right
 	walk_right
 	walk_up
 	walk_up
-	walk_right
+	walk_up
+	walk_up
 	walk_up
 	walk_up
 	step_end
 
 	.macro walk_to_lab
-	walk_left
 	walk_down
 	walk_down
 	walk_down
@@ -278,6 +279,7 @@ PalletTown_Movement_OakEnterRight::
 	walk_down
 	walk_down
 	walk_down
+	walk_right
 	walk_right
 	walk_right
 	walk_right
@@ -288,12 +290,12 @@ PalletTown_Movement_OakWalkToLabLeft::
 	walk_down
 	walk_to_lab
 	walk_right
+	walk_right
 	walk_in_place_faster_up
 	step_end
 
 PalletTown_Movement_OakWalkToLabRight::
 	walk_down
-	walk_left
 	walk_to_lab
 	walk_right
 	walk_in_place_faster_up
@@ -308,17 +310,16 @@ PalletTown_Movement_PlayerWalkToLabLeft::
 	walk_down
 	walk_down
 	walk_to_lab
+	walk_right
 	step_end
 
 PalletTown_Movement_PlayerWalkToLabRight::
 	walk_down
 	walk_down
-	walk_left
 	walk_to_lab
 	step_end
 
 PalletTown_Movement_PlayerEnterLab::
-	walk_right
 	walk_up
 	set_invisible
 	step_end
@@ -472,6 +473,9 @@ PalletTown_EventScript_MomItems::
 	checkitemspace ITEM_REPELLENT
 	goto_if_eq VAR_RESULT, FALSE, PalletTown_EventScript_NoRoomforItems
 	additem ITEM_REPELLENT
+	checkitemspace ITEM_LEVELUP
+	goto_if_eq VAR_RESULT, FALSE, PalletTown_EventScript_NoRoomforItems
+	additem ITEM_LEVELUP
 	checkitemspace ITEM_POKEMON_BOX_LINK
 	goto_if_eq VAR_RESULT, FALSE, PalletTown_EventScript_NoRoomforItems
 	additem ITEM_POKEMON_BOX_LINK
@@ -480,9 +484,6 @@ PalletTown_EventScript_MomItems::
 	goto_if_eq VAR_RESULT, FALSE, PalletTown_EventScript_NoRoomforItems
 	additem ITEM_SUPER_ROD
 	setflag FLAG_GOT_SUPER_ROD
-	checkitemspace ITEM_LEVELUP
-	goto_if_eq VAR_RESULT, FALSE, PalletTown_EventScript_NoRoomforItems
-	additem ITEM_LEVELUP
 	checkitemspace ITEM_POKE_VIAL
 	goto_if_eq VAR_RESULT, FALSE, PalletTown_EventScript_NoRoomforItems
 	additem ITEM_POKE_VIAL
@@ -495,13 +496,8 @@ PalletTown_EventScript_MomItems::
 	closemessage
 	call_if_eq VAR_MAP_SCENE_MOMGIFT, 1, PalletTown_EventScript_MomExit1
 	call_if_eq VAR_MAP_SCENE_MOMGIFT, 2, PalletTown_EventScript_MomExit2
-	opendoor 6, 7
-	waitdooranim
-	applymovement LOCALID_PALLET_MOM, PalletTown_Movement_MomDoor
-	waitmovement 0
+	call_if_eq VAR_MAP_SCENE_MOMGIFT, 1, PalletTown_EventScript_MomDoor
 	removeobject LOCALID_PALLET_MOM
-	closedoor 6, 7
-	waitdooranim
 	setflag FLAG_HIDE_MOM_PALLET
 	clearflag FLAG_GOTSTARTER_NOITEMS
 	setvar VAR_MAP_SCENE_MOMGIFT, 0
@@ -529,11 +525,10 @@ PalletTown_Movement_MomExit1::
 	face_down
 	walk_down
 	walk_down
+	walk_down
 	face_left
 	walk_left
-	walk_left
 	face_down
-	walk_down
 	walk_down
 	walk_down
 	walk_down
@@ -551,22 +546,21 @@ PalletTown_Movement_MomExit2::
 	face_down
 	walk_down
 	walk_down
-	face_left
-	walk_left
-	face_down
 	walk_down
 	walk_down
 	walk_down
 	walk_down
 	walk_down
-	face_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	face_up
 	step_end
+
+PalletTown_EventScript_MomDoor::
+	opendoor 7, 7
+	waitdooranim
+	applymovement LOCALID_PALLET_MOM, PalletTown_Movement_MomDoor
+	waitmovement 0
+	closedoor 7, 7
+	waitdooranim
+	return
 
 PalletTown_Movement_MomDoor::
 	walk_up

@@ -573,12 +573,48 @@ Class: Youngster
 Pic: Youngster
 Gender: Male
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Smart Trainer
 
-Ekans
-Level: 21
+Arbok @ Poison Barb
+Ability: Shed Skin
+Level: 26
+Adamant Nature
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Poison Tail
+- Venom Drench
+- Screech
+- Wrap
+
+Masquerain @ Sitrus Berry
+Ability: Intimidate
+Level: 25
+Bold Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Bubble Beam
+- Scary Face
+- Struggle Bug
+- Whirlwind
+
+Hitmonchan @ Rawst Berry
+Ability: Iron Fist
+Level: 24
+Brave Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Mach Punch
+- Low Sweep
+- Fake Out
+- Foresight
+
+Kabuto @ Oran Berry
+Ability: Weak Armor
+Level: 25
+Jolly Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Aqua Jet
+- Rock Throw
+- Fury Cutter
+- Mud Slap
 
 === TRAINER_YOUNGSTER_DILLON ===
 Name: DILLON
@@ -603,20 +639,48 @@ Class: Youngster
 Pic: Youngster
 Gender: Male
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Smart Trainer
 
-Rattata
-Level: 17
+Raticate @ Silk Scarf
+Ability: Hustle
+Level: 26
+Jolly Nature
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Fake Out
+- Hone Claws
+- Hyper Fang
+- Assurance
 
-Rattata
-Level: 17
+Xatu @ Sitrus Berry
+Ability: Synchronize
+Level: 25
+Bold Nature
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Mirror Move
+- Glare
+- Confuse Ray
+- Confusion
 
-Raticate
-Level: 17
+Magby @ Charcoal
+Ability: Flame Body
+Level: 24
+Naive Nature
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Fire Punch
+- Low Sweep
+- Smog
+- Smokescreen
+
+Bayleef @ Quick Claw
+Ability: Leaf Guard
+Level: 24
+Calm Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Leech Seed
+- Reflect
+- Safeguard
+- Magical Leaf
 
 === TRAINER_YOUNGSTER_DAVE ===
 Name: DAVE
@@ -624,16 +688,48 @@ Class: Youngster
 Pic: Youngster
 Gender: Male
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Smart Trainer
 
-Nidoran M
-Level: 18
+Nidorino @ Persim Berry
+Ability: Sheer Force
+Level: 26
+Jolly Nature
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Focus Energy
+- Thrash
+- Bite
+- Double Kick
 
-Nidorino
-Level: 18
+Mime Jr. @ Oran Berry
+Ability: Filter
+Level: 24
+Modest Nature
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Wide Guard
+- Encore
+- Copycat
+- Confusion
+
+Nidorina @ Sitrus Berry
+Ability: Poison Point
+Level: 25
+Impish Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Toxic Spikes
+- Mud Shot
+- Poison Sting
+- Growl
+
+Murkrow @ Sharp Beak
+Ability: Insomnia
+Level: 24
+Jolly Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Assurance
+- Low Sweep
+- Wing Attack
+- Torment
 
 === TRAINER_YOUNGSTER_BEN_2 ===
 Name: BEN
@@ -1316,7 +1412,7 @@ IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Astonish
 
 Snubbull
-Ability: Intimidate
+Ability: Guard Dog
 Level: 15
 Quiet Nature
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
@@ -4814,20 +4910,48 @@ Class: Engineer
 Pic: Engineer
 Gender: Male
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Smart Trainer
 
-Magnemite
-Level: 18
+Skarmory @ Wacan Berry
+Ability: Full Metal Body
+Level: 26
+Adamant Nature
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Autotomize
+- Metal Claw
+- Aerial Ace
+- Payback
 
-Magnemite
-Level: 18
+Onix @ Sitrus Berry
+Ability: Sturdy
+Level: 25
+Impish Nature
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Dragon Breath
+- Magnitude
+- Smack Down
+- Screech
 
-Magneton
-Level: 18
+Metang @ Occa Berry
+Ability: Clear Body
+Level: 24
+Careful Nature
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Metal Claw
+- Psycho Cut
+- Bulldoze
+- Scary Face
+
+Scyther @ Silver Powder
+Ability: Technician
+Level: 24
+Jolly Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Pounce
+- Wing Attack
+- Steel Wing
+- Quick Attack
 
 === TRAINER_FISHERMAN_DALE ===
 Name: DALE
@@ -5662,16 +5786,68 @@ Class: Gamer
 Pic: Gamer
 Gender: Male
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Smart Trainer
 
-Poliwag
-Level: 18
+Drowzee @ Blunder Policy
+Ability: Bad Dreams
+Level: 26
+Brave Nature
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Hypnosis
+- Disable
+- Heart Stamp
+- Thief
 
-Horsea
-Level: 18
+Mightyena @ Black Glasses
+Ability: Strong Jaw
+Level: 24
+Adamant Nature
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Howl
+- Yawn
+- Sand Attack
+- Bite
+
+Baltoy @ Custap Berry
+Ability: Levitate
+Level: 25
+Calm Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Mud Shot
+- Psybeam
+- Ancient Power
+- Self Destruct
+
+Doduo @ Sitrus Berry
+Ability: Limber
+Level: 24
+Jolly Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Acupressure
+- Double Hit
+- Pluck
+- Quick Attack
+
+Hitmontop @ Black Belt
+Ability: Intimidate
+Level: 25
+Impish Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Helping Hand
+- Fake Out
+- Triple Kick
+- Mach Punch
+
+Pidgeotto @ Oran Berry
+Ability: Big Pecks
+Level: 24
+Timid Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Air Cutter
+- Thundershock
+- Twister
+- Feather Dance
 
 === TRAINER_GAMER_JASPER ===
 Name: JASPER
@@ -5679,16 +5855,48 @@ Class: Gamer
 Pic: Gamer
 Gender: Male
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Smart Trainer
 
-Bellsprout
-Level: 18
+Noctowl @ Light Clay
+Ability: Tinted Lens
+Level: 26
+Modest Nature
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Air Cutter
+- Ominous Wind
+- Reflect
+- Light Screen
 
-Oddish
-Level: 18
+Cubone @ Thick Club
+Ability: Lightning Rod
+Level: 25
+Timid Nature
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Bone Rush
+- Retaliate
+- Focus Energy
+- Growl
+
+Shedinja @ Expert Belt
+Ability: Wonder Guard
+Level: 24
+Adamant Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Shadow Claw
+- Dig
+- Fury Cutter
+- Mud Slap
+
+Happiny @ Berry Juice
+Ability: Natural Cure
+Level: 24
+Calm Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Heal Pulse
+- Copycat
+- Tearful Look
+- Covet
 
 === TRAINER_GAMER_DIRK ===
 Name: DIRK
@@ -5713,16 +5921,48 @@ Class: Gamer
 Pic: Gamer
 Gender: Male
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Smart Trainer
 
-Growlithe
-Level: 18
+Growlithe @ Starf Berry
+Ability: Intimidate
+Level: 26
+Adamant Nature
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Flame Charge
+- Bite
+- Double Kick
+- Retaliate
 
-Vulpix
-Level: 18
+Lileep @ Sitrus Berry
+Ability: Storm Drain
+Level: 24
+Bold Nature
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Ancient Power
+- Mega Drain
+- Leech Seed
+- Brine
+
+Vulpix @ Oran Berry
+Ability: Drought
+Level: 25
+Timid Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Incinerate
+- Will O Wisp
+- Confusion
+- Confuse Ray
+
+Unown @ Metronome
+Ability: Levitate
+Level: 24
+Rash Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 23 SpD / 23 Spe
+- Ancient Power
+- Hidden Power
+- Superpower
+- Nature Power
 
 === TRAINER_GAMER_STAN ===
 Name: STAN
@@ -10127,13 +10367,13 @@ Level: 12
 Lonely Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rock Throw
-- Ember
+- Incinerate
 - Confusion
 - Hypnosis
 
 Zubat @ Big Root
 Ability: Inner Focus
-Level: 14
+Level: 13
 Mild Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Bite
@@ -15288,17 +15528,45 @@ Music: Male
 Double Battle: No
 AI: Smart Trainer
 
-Rattata
-Level: 22
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
-
 Raticate
-Level: 22
+Ability: Technician
+Level: 26
+Naughty Nature
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Steel Wing
+- Focus Energy
+- Fury Cutter
+- Quick Attack
 
-Raticate
-Level: 22
+Xatu
+Ability: Synchronize
+Level: 25
+Bold Nature
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Steel Wing
+- Focus Energy
+- Fury Cutter
+- Quick Attack
+
+Numel
+Ability: Technician
+Level: 24
+Naughty Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Steel Wing
+- Focus Energy
+- Fury Cutter
+- Quick Attack
+
+Bayleef
+Ability: Technician
+Level: 10
+Naughty Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Steel Wing
+- Focus Energy
+- Fury Cutter
+- Quick Attack
 
 === TRAINER_YOUNGSTER_YASU_3 ===
 Name: YASU

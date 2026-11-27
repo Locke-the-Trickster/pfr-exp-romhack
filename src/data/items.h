@@ -12884,7 +12884,7 @@ const struct ItemInfo gItemsInfo[] =
         .fieldUseFunc = NULL,
     },
 
-    [ITEM_TM51] =
+    [ITEM_TM_BUG_BITE] =
     {
         .name = ITEM_NAME("TM51"),
         .price = 3000,
@@ -12895,7 +12895,7 @@ const struct ItemInfo gItemsInfo[] =
         .fieldUseFunc = NULL,
     },
 
-    [ITEM_TM52] =
+    [ITEM_TM_SMACK_DOWN] =
     {
         .name = ITEM_NAME("TM52"),
         .price = 3000,
@@ -12906,7 +12906,7 @@ const struct ItemInfo gItemsInfo[] =
         .fieldUseFunc = NULL,
     },
 
-    [ITEM_TM53] =
+    [ITEM_TM_BULLDOZE] =
     {
         .name = ITEM_NAME("TM53"),
         .price = 3000,
@@ -12917,7 +12917,7 @@ const struct ItemInfo gItemsInfo[] =
         .fieldUseFunc = NULL,
     },
 
-    [ITEM_TM54] =
+    [ITEM_TM_CHILLING_WATER] =
     {
         .name = ITEM_NAME("TM54"),
         .price = 3000,

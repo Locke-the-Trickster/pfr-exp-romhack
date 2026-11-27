@@ -6005,8 +6005,9 @@ void ItemUseCB_RareCandy(u8 taskId, TaskFunc func)
         sFinalLevel = GetMonData(mon, MON_DATA_LEVEL, NULL);
         for (i = sInitialLevel; i < sFinalLevel; i++)
             AdjustFriendship(mon, FRIENDSHIP_EVENT_GROW_LEVEL);
-        Task_DoUseItemAnim(taskId);
-        gItemUseCB = ItemUseCB_RareCandyStep;
+        //Task_DoUseItemAnim(taskId);
+        //gItemUseCB = ItemUseCB_RareCandyStep;
+        ItemUseCB_RareCandyStep(taskId, func);
     }
 }
 

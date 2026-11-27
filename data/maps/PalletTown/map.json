@@ -88,27 +88,27 @@
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "NULL",
+      "script": "PalletTown_EventScript_MomItems",
       "flag": "FLAG_HIDE_MOM_PALLET"
     }
   ],
   "warp_events": [
     {
-      "x": 6,
+      "x": 7,
       "y": 7,
       "elevation": 0,
       "dest_map": "MAP_PALLET_TOWN_PLAYERS_HOUSE_1F",
       "dest_warp_id": "1"
     },
     {
-      "x": 15,
+      "x": 17,
       "y": 7,
       "elevation": 0,
       "dest_map": "MAP_PALLET_TOWN_RIVALS_HOUSE",
       "dest_warp_id": "0"
     },
     {
-      "x": 16,
+      "x": 18,
       "y": 13,
       "elevation": 0,
       "dest_map": "MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB",
@@ -156,7 +156,7 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 16,
+      "x": 18,
       "y": 16,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -164,7 +164,7 @@
     },
     {
       "type": "sign",
-      "x": 4,
+      "x": 5,
       "y": 7,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -172,7 +172,7 @@
     },
     {
       "type": "sign",
-      "x": 13,
+      "x": 15,
       "y": 7,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -180,8 +180,8 @@
     },
     {
       "type": "sign",
-      "x": 9,
-      "y": 11,
+      "x": 10,
+      "y": 10,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "PalletTown_EventScript_TownSign"
